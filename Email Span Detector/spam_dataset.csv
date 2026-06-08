@@ -1,0 +1,98 @@
+category,keyword,weight,description
+financial,win money,0.9,Financial scam indicator
+financial,free money,0.9,Financial scam indicator
+financial,cash bonus,0.85,Financial scam indicator
+financial,million dollars,0.95,Financial scam indicator
+financial,inheritance,0.8,Financial scam indicator
+financial,lottery,0.9,Lottery scam
+financial,prize,0.75,Prize scam
+financial,winner,0.7,Prize notification
+financial,claim now,0.85,Urgency financial
+financial,bank account,0.7,Phishing attempt
+financial,credit card,0.75,Phishing attempt
+financial,verify account,0.85,Phishing attempt
+financial,suspended account,0.9,Phishing attempt
+financial,urgent payment,0.85,Payment scam
+financial,wire transfer,0.8,Payment scam
+urgency,act now,0.8,Urgency tactic
+urgency,limited time,0.75,Urgency tactic
+urgency,expires today,0.8,Urgency tactic
+urgency,urgent,0.7,Urgency tactic
+urgency,immediate action,0.85,Urgency tactic
+urgency,don't wait,0.7,Urgency tactic
+urgency,hurry,0.65,Urgency tactic
+urgency,last chance,0.8,Urgency tactic
+urgency,only today,0.75,Urgency tactic
+marketing,click here,0.7,Marketing spam
+marketing,buy now,0.75,Marketing spam
+marketing,order now,0.75,Marketing spam
+marketing,special offer,0.65,Marketing spam
+marketing,discount,0.6,Marketing spam
+marketing,free trial,0.65,Marketing spam
+marketing,no cost,0.7,Marketing spam
+marketing,risk free,0.7,Marketing spam
+marketing,satisfaction guaranteed,0.65,Marketing spam
+marketing,limited offer,0.7,Marketing spam
+marketing,exclusive deal,0.7,Marketing spam
+marketing,best price,0.6,Marketing spam
+suspicious,congratulations,0.75,Suspicious greeting
+suspicious,you have been selected,0.85,Suspicious selection
+suspicious,dear friend,0.7,Generic greeting
+suspicious,dear sir/madam,0.65,Generic greeting
+suspicious,this is not spam,0.9,Obvious spam
+suspicious,100% free,0.8,Too good to be true
+suspicious,no obligation,0.7,Suspicious claim
+suspicious,no questions asked,0.85,Suspicious claim
+suspicious,guaranteed,0.65,Suspicious claim
+suspicious,amazing,0.6,Exaggeration
+suspicious,incredible,0.6,Exaggeration
+suspicious,unbelievable,0.7,Exaggeration
+phishing,click link,0.85,Phishing attempt
+phishing,verify identity,0.9,Phishing attempt
+phishing,confirm password,0.95,Phishing attempt
+phishing,update information,0.85,Phishing attempt
+phishing,security alert,0.8,Phishing attempt
+phishing,account locked,0.9,Phishing attempt
+phishing,unusual activity,0.85,Phishing attempt
+phishing,reset password,0.8,Phishing attempt
+adult,viagra,0.95,Adult content
+adult,cialis,0.95,Adult content
+adult,adult content,0.95,Adult content
+adult,xxx,0.9,Adult content
+adult,dating,0.7,Dating spam
+adult,meet singles,0.8,Dating spam
+adult,hot singles,0.85,Dating spam
+medical,weight loss,0.75,Medical spam
+medical,lose weight,0.75,Medical spam
+medical,diet pills,0.85,Medical spam
+medical,miracle cure,0.9,Medical spam
+medical,doctor approved,0.7,Medical spam
+scam,nigerian prince,0.99,Classic scam
+scam,beneficiary,0.85,Inheritance scam
+scam,transfer funds,0.85,Money transfer scam
+scam,confidential,0.7,Suspicious secrecy
+scam,secret,0.65,Suspicious secrecy
+scam,offshore,0.8,Financial scam
+scam,tax haven,0.85,Financial scam
+technical,remove,0.5,Unsubscribe spam
+technical,unsubscribe,0.4,Legitimate unsubscribe
+technical,opt out,0.4,Legitimate opt-out
+technical,click below,0.65,Suspicious link
+technical,open attachment,0.75,Malware risk
+technical,download now,0.7,Malware risk
+technical,install,0.65,Software spam
+legal,legal action,0.8,Threat spam
+legal,lawsuit,0.8,Threat spam
+legal,court,0.75,Threat spam
+legal,attorney,0.7,Legal threat
+legal,settlement,0.7,Legal spam
+crypto,bitcoin,0.7,Crypto spam
+crypto,cryptocurrency,0.7,Crypto spam
+crypto,investment opportunity,0.8,Investment scam
+crypto,double your money,0.95,Investment scam
+crypto,guaranteed returns,0.9,Investment scam
+work,work from home,0.75,Work scam
+work,make money online,0.8,Work scam
+work,easy money,0.85,Work scam
+work,no experience needed,0.75,Work scam
+work,earn from home,0.75,Work scam
